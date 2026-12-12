@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Raaga Detector Hero Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070714"/>
+      <stop offset="55%" stop-color="#11112b"/>
+      <stop offset="100%" stop-color="#1a1642"/>
+    </linearGradient>
+    <radialGradient id="purpleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6c5ce7" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#a29bfe" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0a0a1a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fd79a8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0a0a1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#a29bfe"/>
+      <stop offset="100%" stop-color="#fd79a8"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff6b6b"/>
+      <stop offset="25%" stop-color="#ffd43b"/>
+      <stop offset="50%" stop-color="#51cf66"/>
+      <stop offset="75%" stop-color="#339af0"/>
+      <stop offset="100%" stop-color="#e64980"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .spin-slow {
+        transform-origin: 215px 175px;
+        animation: spin 28s linear infinite;
+      }
+      .pulse-ring {
+        transform-origin: 215px 175px;
+        animation: pulse 3.2s ease-in-out infinite;
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.45; transform: scale(0.96); }
+        50% { opacity: 0.95; transform: scale(1.04); }
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1200" height="360" rx="20" fill="url(#bgGrad)"/>
+  <rect width="1200" height="360" rx="20" fill="url(#grid)"/>
+  <circle cx="215" cy="175" r="190" fill="url(#purpleGlow)"/>
+  <circle cx="1020" cy="70" r="180" fill="url(#pinkGlow)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="19" fill="none" stroke="#6c5ce7" stroke-opacity="0.4" stroke-width="1.5"/>
+
+  <!-- Left: 12-Swara Orbital Mandala -->
+  <g>
+    <circle cx="215" cy="175" r="126" fill="none" stroke="#2d2b5e" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="215" cy="175" r="98" fill="none" stroke="#3c3978" stroke-width="1.5"/>
+    <circle cx="215" cy="175" r="68" fill="#12122e" stroke="#6c5ce7" stroke-width="2" class="pulse-ring" filter="url(#glow)"/>
+    <circle cx="215" cy="175" r="46" fill="#171738" stroke="#a29bfe" stroke-opacity="0.5" stroke-width="1.2"/>
+
+    <!-- Center Swara Core -->
+    <text x="215" y="171" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#ffe066" filter="url(#glow)">Ga</text>
+    <text x="215" y="195" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="11" fill="#a29bfe" letter-spacing="1">329.6 Hz · +2¢</text>
+
+    <!-- Rotating 12 Swara Nodes (radius 98 around 215,175) -->
+    <g class="spin-slow">
+      <!-- 0 deg: S (#ff6b6b) -->
+      <line x1="215" y1="175" x2="215" y2="77" stroke="#ff6b6b" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="215" cy="77" r="9" fill="#ff6b6b"/>
+      <text x="215" y="59" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#ff6b6b">S</text>
+
+      <!-- 30 deg: r (#ffa502) -->
+      <circle cx="264" cy="90.1" r="5" fill="#ffa502" fill-opacity="0.45"/>
+      <text x="275" y="75" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10" fill="#6c6c8a">r</text>
+
+      <!-- 60 deg: R (#ff8c00) -->
+      <line x1="215" y1="175" x2="299.9" y2="126" stroke="#ff8c00" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="299.9" cy="126" r="8" fill="#ff8c00"/>
+      <text x="318" y="118" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#ff8c00">R</text>
+
+      <!-- 90 deg: g (#ffd43b) -->
+      <circle cx="313" cy="175" r="5" fill="#ffd43b" fill-opacity="0.45"/>
+      <text x="332" y="179" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10" fill="#6c6c8a">g</text>
+
+      <!-- 120 deg: G (#ffe066) -->
+      <line x1="215" y1="175" x2="299.9" y2="224" stroke="#ffe066" stroke-opacity="0.35" stroke-width="1.5"/>
+      <circle cx="299.9" cy="224" r="11" fill="#ffe066" filter="url(#glow)"/>
+      <text x="319" y="236" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="800" fill="#ffe066">G</text>
+
+      <!-- 150 deg: M (#51cf66) -->
+      <circle cx="264" cy="259.9" r="5" fill="#51cf66" fill-opacity="0.45"/>
+      <text x="275" y="280" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10" fill="#6c6c8a">M</text>
+
+      <!-- 180 deg: M# (#20c997) -->
+      <line x1="215" y1="175" x2="215" y2="273" stroke="#20c997" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="215" cy="273" r="8.5" fill="#20c997"/>
+      <text x="215" y="295" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#20c997">M♯</text>
+
+      <!-- 210 deg: P (#339af0) -->
+      <line x1="215" y1="175" x2="166" y2="259.9" stroke="#339af0" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="166" cy="259.9" r="9.5" fill="#339af0"/>
+      <text x="155" y="280" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#339af0">P</text>
+
+      <!-- 240 deg: d (#845ef7) -->
+      <circle cx="130.1" cy="224" r="5" fill="#845ef7" fill-opacity="0.45"/>
+      <text x="112" y="236" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10" fill="#6c6c8a">d</text>
+
+      <!-- 270 deg: D (#9775fa) -->
+      <line x1="215" y1="175" x2="117" y2="175" stroke="#9775fa" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="117" cy="175" r="8.5" fill="#9775fa"/>
+      <text x="97" y="179" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#9775fa">D</text>
+
+      <!-- 300 deg: n (#f06595) -->
+      <circle cx="130.1" cy="126" r="5" fill="#f06595" fill-opacity="0.45"/>
+      <text x="112" y="118" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10" fill="#6c6c8a">n</text>
+
+      <!-- 330 deg: N (#e64980) -->
+      <line x1="215" y1="175" x2="166" y2="90.1" stroke="#e64980" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="166" cy="90.1" r="8.5" fill="#e64980"/>
+      <text x="155" y="75" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#e64980">N</text>
+    </g>
+  </g>
+
+  <!-- Right: Title, Tagline & Feature Chips -->
+  <g transform="translate(410, 62)">
+    <!-- Eyebrow Pill -->
+    <rect x="0" y="0" width="320" height="28" rx="14" fill="#1d1b4b" stroke="#6c5ce7" stroke-opacity="0.7" stroke-width="1"/>
+    <circle cx="18" cy="14" r="4.5" fill="#00b894"/>
+    <text x="32" y="18.5" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="700" fill="#a29bfe" letter-spacing="0.8">INDIAN CLASSICAL MUSIC DSP ENGINE</text>
+
+    <!-- Main Heading -->
+    <text x="0" y="84" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1">Raaga Detector</text>
+
+    <!-- Subtitle -->
+    <text x="2" y="122" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="18.5" fill="#b2b2d8">
+      Sing or play into your mic — decode swaras, cents &amp; Hindustani raagas in real time.
+    </text>
+
+    <!-- Architecture Pills -->
+    <g transform="translate(0, 152)">
+      <rect x="0" y="0" width="218" height="38" rx="10" fill="#17173a" stroke="#393678" stroke-width="1"/>
+      <text x="16" y="24" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#ffffff">⚡ YIN + Autocorrelation</text>
+
+      <rect x="232" y="0" width="192" height="38" rx="10" fill="#17173a" stroke="#393678" stroke-width="1"/>
+      <text x="248" y="24" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#ffffff">🎼 20 Built-in Raagas</text>
+
+      <rect x="438" y="0" width="214" height="38" rx="10" fill="#17173a" stroke="#393678" stroke-width="1"/>
+      <text x="454" y="24" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#ffffff">🎯 Live Sa Calibration</text>
+    </g>
+
+    <!-- 12-Swara Spectrum Ribbon -->
+    <g transform="translate(0, 218)">
+      <text x="0" y="12" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#6c6c8a" letter-spacing="1.2">LIVE 12-SWARA SPECTRUM · rag.py</text>
+      <rect x="0" y="22" width="730" height="4" rx="2" fill="#1c1c3e"/>
+      <rect x="0" y="22" width="54" height="4" rx="2" fill="#ff6b6b"/>
+      <rect x="61" y="22" width="54" height="4" rx="2" fill="#ffa502"/>
+      <rect x="122" y="22" width="54" height="4" rx="2" fill="#ff8c00"/>
+      <rect x="183" y="22" width="54" height="4" rx="2" fill="#ffd43b"/>
+      <rect x="244" y="22" width="54" height="4" rx="2" fill="#ffe066"/>
+      <rect x="305" y="22" width="54" height="4" rx="2" fill="#51cf66"/>
+      <rect x="366" y="22" width="54" height="4" rx="2" fill="#20c997"/>
+      <rect x="427" y="22" width="54" height="4" rx="2" fill="#339af0"/>
+      <rect x="488" y="22" width="54" height="4" rx="2" fill="#845ef7"/>
+      <rect x="549" y="22" width="54" height="4" rx="2" fill="#9775fa"/>
+      <rect x="610" y="22" width="54" height="4" rx="2" fill="#f06595"/>
+      <rect x="671" y="22" width="59" height="4" rx="2" fill="#e64980"/>
+    </g>
+  </g>
+</svg>
